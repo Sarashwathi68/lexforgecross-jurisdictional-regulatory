@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep the resolver entirely browser-side with deterministic corpus and analysis modules; the product explicitly excludes backend, authentication, persistence, and API calls.
+- Separate exact corpus quotes from analysis rules and test those rules independently so interpretations cannot silently alter source text.
+- Distinguish conditional regulatory tensions from proven contradictions; the sample corpus alone does not establish real-world legal compliance.
